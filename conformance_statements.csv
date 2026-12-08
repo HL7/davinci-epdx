@@ -382,13 +382,10 @@ reference,statement,sourcefile
 §pdex-381,Access Tokens **SHALL** be required to access the Group,provider-access-api.md
 §pdex-382,Access and Refresh Tokens **SHOULD** be issued to support,provider-access-api.md
 §pdex-383,Exchange **SHOULD** be registered in accordance with the approach defined in the,provider-access-api.md
-§pdex-384,When providers are building a health history for a new patient the information they are interested in **MAY** include:,usecasescenarios.md
-§pdex-385,"For example, as part of an event or episode of care the provider **MAY** be interested in the following types of data:",usecasescenarios.md
-§pdex-386,These types of data **SHALL** be mapped to FHIR clinical resources as follows:,usecasescenarios.md
-§pdex-387,"A payer **SHOULD** provide the most recent version of the Patient, Practitioner, Organization and Location resources.",usecasescenarios.md
-§pdex-388,"A payer **MAY** choose to support FHIR resource data versioning in their API including Patient, Practitioner, Organization and Location resources.",usecasescenarios.md
-§pdex-389,In such cases resources **SHOULD** follow the [vread](https://www.hl7.org/fhir/http.html#vread) guidance in the HTTP section of the FHIR specification.,usecasescenarios.md
-§pdex-390,"If a payer chooses to support FHIR resource data versioning of related resource references, the referring resource **SHALL** use the [vread](https://www.hl7.org/fhir/http.html#vread) format of reference:",usecasescenarios.md
+§pdex-387,"A payer **SHOULD** provide the most recent version of the Patient, Practitioner, Organization and Location resources.",overview.md
+§pdex-388,"A payer **MAY** choose to support FHIR resource data versioning in their API including Patient, Practitioner, Organization and Location resources.",overview.md
+§pdex-389,In such cases resources **SHOULD** follow the [vread](https://www.hl7.org/fhir/http.html#vread) guidance in the HTTP section of the FHIR specification.,overview.md
+§pdex-390,"If a payer chooses to support FHIR resource data versioning of related resource references, the referring resource **SHALL** use the [vread](https://www.hl7.org/fhir/http.html#vread) format of reference:",overview.md
 §pdex-391,"In this scenario the Clinician that reviews the Member History is only interested in information in the Member record since their last visit and **MAY** want to exclude information from their own organization, since that information will already be recorded in their EMR system.",workflowexamples.md
 §pdex-392,"The server SHOULD return at least all resources that it has that are in the patient compartment for the identified patient(s), and any resource referenced from those, including binaries and attachments.",OperationDefinition-patient-everything-pdex-intro.md
 §pdex-393,"In the US Realm, at a minimum, the resources returned SHALL include all the data covered by the meaningful use common data elements as defined in the US Core [3.1.1]({{site.data.fhir.ver.uscore3}}) or [6.1.0]({{site.data.fhir.ver.uscore6}}) Implementation Guide.",OperationDefinition-patient-everything-pdex-intro.md
