@@ -48,7 +48,7 @@ In this scenario, Arthur has signed up for a new  Medicare advantage plan with p
 
 ### Useful Patient History for Providers
 
-§pdex-384: When providers are building a health history for a new patient the information they are interested in **MAY** include: §
+<a name="pdex-384"> </a>When providers are building a health history for a new patient the information they are interested in may include:
 
 - Ambulatory events
 - In-patient events
@@ -57,7 +57,7 @@ In this scenario, Arthur has signed up for a new  Medicare advantage plan with p
 
 This Guide will focus on a method to enable a provider to query the health record of a health plan member they are treating for information that is of interest to them in relation to the care of the member. The CDS-Hooks method that is described in a later section enables a provider to query for information in the member's health record at the health plan using US Core profiles and search parameters and subsequently select, either manually or by pre-defined automated tools, the records they want to commit to the patient's health record in the provider's EMR.
 
-§pdex-385: For example, as part of an event or episode of care the provider **MAY** be interested in the following types of data: §
+<a name="pdex-385"> </a>For example, as part of an event or episode of care the provider may be interested in the following types of data:
 
 * Consultations/Encounters
 * Practitioners who the patient has seen
@@ -74,7 +74,7 @@ This Guide will focus on a method to enable a provider to query the health recor
 * Notes 
 * Family History.
 
-§pdex-386: Where a payer elects to exchange any of the data types listed above, the table below identifies the FHIR R4 / US Core profile that the payer **MAY** use for each. § The list is illustrative for the use case described on this page; this Use Case Scenarios page is informative, and nothing in the table should be read as adding a normative obligation beyond what is required by the relevant regulation or by the conformance statements on the operation-specific pages of this IG. In particular, data types that are not within the scope of the applicable regulatory data-exchange obligation (for example, Family History, or non-Implantable Devices) are listed here only to illustrate possible mapping choices for payers that voluntarily exchange them; this IG does not require payers to support those data types.
+<a name="pdex-386"> </a>Where a payer elects to exchange any of the data types listed above, the table below identifies the FHIR R4 / US Core profile that the payer can use for each. The list is illustrative for the use case described on this page; this Use Case Scenarios page is informative, and nothing in the table should be read as adding a normative obligation beyond what is required by the relevant regulation or by the conformance statements on the operation-specific pages of this IG. In particular, data types that are not within the scope of the applicable regulatory data-exchange obligation (for example, Family History, or non-Implantable Devices) are listed here only to illustrate possible mapping choices for payers that voluntarily exchange them; this IG does not require payers to support those data types.
 {% include style_insert_table_blue.html %}
 
 | Data type                              | FHIR R4/US Core STU3 profile                                                                                  |
@@ -99,14 +99,6 @@ Payers may not have in-depth health history for a health plan member since the m
 
 ### Versioning of FHIR Data
 
-§pdex-387: A payer **SHOULD** provide the most recent version of the Patient, Practitioner, Organization and Location resources. §
-
-§pdex-388: A payer **MAY** choose to support FHIR resource data versioning in their API including Patient, Practitioner, Organization and Location resources. § §pdex-389: In such cases resources **SHOULD** follow the [vread](https://www.hl7.org/fhir/http.html#vread) guidance in the HTTP section of the FHIR specification. §
-
-§pdex-390: If a payer chooses to support FHIR resource data versioning of related resource references, the referring resource **SHALL** use the [vread](https://www.hl7.org/fhir/http.html#vread) format of reference: §
-
-    [type]/[id]/_history/[vid]
-
-Supporting versioning of FHIR data implies supporting the [vread](https://www.hl7.org/fhir/http.html#vread) and [history](https://www.hl7.org/fhir/http.html#history) interactions in the FHIR specification.
+The conformance statements on versioning of FHIR data (pdex-387 to pdex-390) are on the trial-use [Overview](overview.html#versioning-of-fhir-data) page.
 
 [Next Page - CDS-Hooks](cds-hooks.html)
