@@ -484,3 +484,10 @@ INFORMATION: StructureDefinition-pdex-member-opt-out.html: The html source conta
 # shownav in sushi-config.yaml; that override was removed in 2.2.1 so the
 # template default applies.)
 %DA VINCI: Must have the IG parameter shownav=true%
+
+# ============================================================================
+# CapabilityStatement pages: heading level skips from h2 to h4
+# ============================================================================
+# Reason for suppression: the "SHALL/SHOULD Support the Following Implementation Guides" headings are h4 elements in the CapabilityStatement narrative that the IG Publisher generates itself. PDex supplies no narrative for these CapabilityStatements, so the heading structure is not under the IG's control; the page title is h2 and the generated section starts at h4. The fix belongs in the IG Publisher's CapabilityStatement renderer. Matched on the generated heading text, so a heading skip anywhere else in the IG is still reported.
+%The page skips a heading level: <h4> 'SHALL Support the Following Implementation Guides'%
+%The page skips a heading level: <h4> 'SHOULD Support the Following Implementation Guides'%
