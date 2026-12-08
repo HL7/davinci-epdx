@@ -4,7 +4,7 @@
 
 A downloadable version of this IG is available so it can be hosted locally:
 
-- [Downloadable Copy(compressed folder)](full-ig.zip)
+- [Downloadable Copy(compressed folder)](../full-ig.zip)
 
 A downloadable version of the core FHIR R4 specification is here:
 
@@ -15,14 +15,14 @@ A downloadable version of the core FHIR R4 specification is here:
 
 All the examples that are used in this Implementation Guide available for download:
 
-- [JSON(compressed folder)](examples.json.zip)
-- [XML(compressed folder)](examples.xml.zip)
+- [JSON(compressed folder)](../examples.json.zip)
+- [XML(compressed folder)](../examples.xml.zip)
 
 ### Definitions
 
-- [JSON Definitions (zip)](definitions.json.zip)
-- [XML Definitions (zip)](definitions.xml.zip)
-- [Turtle Definitions (zip)](definitions.ttl.zip)
+- [JSON Definitions (zip)](../definitions.json.zip)
+- [XML Definitions (zip)](../definitions.xml.zip)
+- [Turtle Definitions (zip)](../definitions.ttl.zip)
 
 ### IG/package dependencies
 
