@@ -491,3 +491,9 @@ INFORMATION: StructureDefinition-pdex-member-opt-out.html: The html source conta
 # Reason for suppression: the "SHALL/SHOULD Support the Following Implementation Guides" headings are h4 elements in the CapabilityStatement narrative that the IG Publisher generates itself. PDex supplies no narrative for these CapabilityStatements, so the heading structure is not under the IG's control; the page title is h2 and the generated section starts at h4. The fix belongs in the IG Publisher's CapabilityStatement renderer. Matched on the generated heading text, so a heading skip anywhere else in the IG is still reported.
 %The page skips a heading level: <h4> 'SHALL Support the Following Implementation Guides'%
 %The page skips a heading level: <h4> 'SHOULD Support the Following Implementation Guides'%
+
+# ============================================================================
+# CMS HIPPS code system
+# ============================================================================
+# Reason for suppression: PDexPAInstitutionalProcedureCodes and PDexPAInstitutionalProcedureCodesVS include HIPPS rate codes using https://www.cms.gov/Medicare/Medicare-Fee-for-Service-Payment/ProspMedicareFeeSvcPmtGen/HIPPSCodes, which is the TSMG-endorsed URI recorded in HL7 Terminology (THO NamingSystem HIPPS). The reference is correct; it is not an http/https problem like FHIR-59963 (HCPCS). THO's HIPPS CodeSystem carries no content and tx.fhir.org has no HIPPS definition, so the value sets cannot be expanded. CARIN BB and PCT reference the same URI. Only the expansion message is suppressed, so any other HIPPS issue is still reported.
+%A definition for CodeSystem 'https://www.cms.gov/Medicare/Medicare-Fee-for-Service-Payment/ProspMedicareFeeSvcPmtGen/HIPPSCodes' could not be found, so the value set cannot be expanded%
