@@ -28,7 +28,7 @@ This version of the API uses a variation of the Bulk Member Match, from the [Pay
 
 Providers and Payers are encouraged to support Provider Access (v2). It provides a number of benefits to both Providers and Payers. These benefits include:
 
-- Providers can notify patients of new patients they are treating.
+- Providers can notify payers of new patients they are treating.
 - Provider can submit a member match for members they are planning to treat without retrieving the information for all members that are attributed to them.
 - The Provider-member-match enables data exchange to be focused on members who are actively seeking care.
 - If providers focus on active patients, the default list of members to retrieve data for will be smaller than requesting an entire list. This will be easier and more efficient to process for payers.

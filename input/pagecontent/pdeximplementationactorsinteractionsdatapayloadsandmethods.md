@@ -18,7 +18,7 @@ This section defines the Actors, Exchange Interactions and Data Payloads covered
 The Member Health History is represented as a series of FHIR Resources that are based on a superset 
 of [US Core 3.1.1]({{site.data.fhir.ver.uscore3}}) or [US Core 6.1.0]({{site.data.fhir.ver.uscore6}}), HRex and PDex profiles. 
 The content/payload of the Member Health History may be augmented by FHIR resources that are 
-generated from other HL7 Da Vinci IG use cases, such as Coverage Requirements Determination(CRD) or Prior Authorization
+generated from other HL7 Da Vinci IG use cases, such as Coverage Requirements Discovery (CRD) or Prior Authorization
 Support (PAS).
 
 ### Actors

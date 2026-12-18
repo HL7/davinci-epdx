@@ -44,7 +44,7 @@ Arthur Dent is a 68-year-old Male.
 
 He has recently switched from Medicare Advantage Plan A and enrolled in Medicare Advantage Plan B.
 
-In this scenario, Arthur has signed up for a new  Medicare advantage plan with payer C during the open enrollment period. Before the initiation of his coverage beginning January 1, payer C has established communication with the patient and has provided the patient with a secure log in to the payer C patient portal. Patient continues to have an active login to payer B patient portal.
+In this scenario, Arthur has enrolled in a new Medicare Advantage plan (Plan B) during the open enrollment period. Before his coverage begins on January 1, Plan B has established communication with the patient and has set up a secure login to the Plan B patient portal for him. Arthur continues to have an active login to the Plan A patient portal.
 
 ### Useful Patient History for Providers
 
