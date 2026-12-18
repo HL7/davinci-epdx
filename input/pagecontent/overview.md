@@ -125,7 +125,7 @@ Since Health Plans compile information from many sources to create a Member's He
 
 §pdex-125: Health Plans **SHOULD** accept and retain provenance records that they receive as part of any exchange of FHIR data. § §pdex-126: Where a FHIR Provenance resource is not provided, such as when data is received from other non-FHIR sources, the Health Plan **SHOULD** create FHIR Provenance record(s) to identify the source of the information being exchanged. §
 
-§pdex-127: For each PDex information exchange, the Health Plan **SHALL** provide at least one `Provenance` resource naming the Health Plan as the Transmitter of the data — i.e., a `Provenance` whose `agent[].type` includes a `Transmitter` entry and whose `agent.who` references the Health Plan's `Organization`, with `target[]` referencing the resources transmitted in the exchange. § This is an **exchange-level (per-bundle)** obligation: a single Transmitter Provenance per exchange satisfies §pdex-127. The Health Plan is **not** required to add a Transmitter `agent` entry to every per-resource Provenance that the exchange may also carry; per-resource Author/Source Provenance records (see §pdex-05 / §pdex-04 on the [PDex Provenance](PDexProvenance.html) page) are retained as-is alongside the exchange-level Transmitter Provenance. The Transmitter Provenance is **in addition to** any per-resource Author/Source Provenance returned with the data, not a substitute for it. See [PDex Provenance — Two distinct Provenance obligations](PDexProvenance.html) for the full distinction between the per-exchange Transmitter requirement and the per-resource Author/Source recommendation.
+§pdex-127: For each PDex information exchange, the Health Plan **SHALL** provide at least one `Provenance` resource naming the Health Plan as the Transmitter of the data — i.e., a `Provenance` whose `agent[].type` includes a `Transmitter` entry and whose `agent.who` references the Health Plan's `Organization`, with `target[]` referencing the resources transmitted in the exchange. § This is an **exchange-level (per-bundle)** obligation: a single Transmitter Provenance per exchange satisfies pdex-127. The Health Plan is **not** required to add a Transmitter `agent` entry to every per-resource Provenance that the exchange may also carry; per-resource Author/Source Provenance records (see pdex-05 / pdex-04 on the [PDex Provenance](PDexProvenance.html) page) are retained as-is alongside the exchange-level Transmitter Provenance. The Transmitter Provenance is **in addition to** any per-resource Author/Source Provenance returned with the data, not a substitute for it. See [PDex Provenance — Two distinct Provenance obligations](PDexProvenance.html) for the full distinction between the per-exchange Transmitter requirement and the per-resource Author/Source recommendation.
 
 §pdex-128: In the case of historical data, the Health Plan **SHOULD** identify the author, source and source format of the data. §
 
@@ -133,5 +133,17 @@ Retrieving Provenance for resources is accomplished by adding "_revinclude=Prove
 
 Provenance is covered in more detail in [Handling Data Provenance](handlingdataprovenance.html).
 
+
+### Versioning of FHIR Data
+
+§pdex-387: A payer **SHOULD** provide the most recent version of the Patient, Practitioner, Organization and Location resources. §
+
+§pdex-388: A payer **MAY** choose to support FHIR resource data versioning in their API including Patient, Practitioner, Organization and Location resources. § §pdex-389: In such cases resources **SHOULD** follow the [vread](https://www.hl7.org/fhir/http.html#vread) guidance in the HTTP section of the FHIR specification. §
+
+§pdex-390: If a payer chooses to support FHIR resource data versioning of related resource references, the referring resource **SHALL** use the [vread](https://www.hl7.org/fhir/http.html#vread) format of reference: §
+
+    [type]/[id]/_history/[vid]
+
+Supporting versioning of FHIR data implies supporting the [vread](https://www.hl7.org/fhir/http.html#vread) and [history](https://www.hl7.org/fhir/http.html#history) interactions in the FHIR specification.
 
 [Next Page - Introduction](introduction.html)

@@ -36,6 +36,8 @@ To run Sushi only:
 
     sushi fsh -o ./input
 
+The IG Publisher helper scripts (`_updatePublisher`, `_genonce`, `_gencontinuous`, `_build`) are no longer kept in this repository, because the IG Publisher reports scripts in an IG repository as a QA error. Get them from https://github.com/HL7/ig-publisher-scripts and keep them outside the repository (they are listed in `.gitignore` if you copy them in).
+
 To prepare to run the publisher:
 
     ./_updatePublisher.sh
