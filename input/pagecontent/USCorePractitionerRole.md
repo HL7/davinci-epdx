@@ -27,7 +27,7 @@ resource are:
 
 ### Example PractitionerRole Resource
 
-An example mapping of an PractitionerRole resource is shown here:
+An example mapping of a PractitionerRole resource is shown here:
 
 <pre>
 {

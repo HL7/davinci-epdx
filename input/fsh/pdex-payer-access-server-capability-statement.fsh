@@ -60,7 +60,7 @@ Usage: #definition
 * rest.resource[=].interaction[+].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
 * rest.resource[=].interaction[=].extension.valueCode = #MAY
 * rest.resource[=].interaction[=].code = #history-type
-* rest.resource[=].interaction[=].documentation = "Retrieve the change history fora Group Resource."
+* rest.resource[=].interaction[=].documentation = "Retrieve the change history for a Group Resource."
 * rest.resource[=].searchParam[0].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
 * rest.resource[=].searchParam[=].extension.valueCode = #SHALL
 * rest.resource[=].searchParam[=].name = "identifier"

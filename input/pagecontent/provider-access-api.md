@@ -144,7 +144,7 @@ provides transactions to manage the Group resource through Add, change and delet
 
 The [AttributionListStatus extension]({{site.data.fhir.ver.atr}}/StructureDefinition-ext-attributionListStatus.html) can have one of three values:
 - draft: Used when building a list and it is not considered ready for use.
-- final: Used for lists that may be governed by contractual considerations and should bot be changed.
+- final: Used for lists that may be governed by contractual considerations and should not be changed.
 - open: Use for lists that can be amended. For example when a provider is still accepting patients. 
 
 §pdex-346: A provider **MAY** have more than one list. § For example, a list marked as Final related to a Value-based care contract and an "open" list where the Provider is still accepting patients under a different care arrangement. 
@@ -298,7 +298,7 @@ be followed.
 
 §pdex-376: Implementers **SHOULD** implement OAuth 2.0 access management in accordance with the SMART Backend Services §
 Authorization Profile. When SMART Backend Services Authorization is used, Bulk Data Status Request and Bulk Data 
-§pdex-377: Output File Requests with requiresAccessToken=true **SHALL** be protected the same way the Bulk Data Kick-off Request, §
+§pdex-377: Output File Requests with requiresAccessToken=true **SHALL** be protected the same way as the Bulk Data Kick-off Request, §
 including an access token with scopes that cover all resources being exported. §pdex-378: A server **MAY** §
 additionally restrict Bulk Data Status Request and Bulk Data Output File Requests by limiting 
 them to the client that originated the export. §pdex-379: Health plans **SHALL** limit the data returned to §

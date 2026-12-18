@@ -25,7 +25,7 @@ The essential fields (Must Support or Cardinality greater than 0..*) to be provi
 |  Goal.description     |  description     |     1..1    | CodeableConcept                    |
 |  Goal.subject         |  subject         |     1..1    | Reference(US Core Patient Profile) |
 |  Goal.target          |  target          |     0..*    | BackboneElement                    |
-|  Goal.due[x]:dueDate  |  due[x]:dueDate  |     0..1    | date                               |
+|  Goal.target.due[x]:dueDate  |  due[x]:dueDate  |     0..1    | date                               |
 
 <i>[Table Definition](index.html#mapping-adjudicated-claims-encounter-and-prior-authorization-information)</i>
 

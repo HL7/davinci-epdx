@@ -87,7 +87,7 @@ Description: "The details of the review action that is necessary for the authori
 * extension[reasonCode].valueCodeableConcept from X12278ReviewDecisionReasonCode (required)
 * extension[reasonCode] ^short = "Explanation of the pending, review denial or partial approval"
 * extension[secondSurgicalOpinionFlag].value[x] only boolean
-* extension[secondSurgicalOpinionFlag] ^short = "Whether a second surgical opinion is need for approval"
+* extension[secondSurgicalOpinionFlag] ^short = "Whether a second surgical opinion is needed for approval"
 * ^extension.url = "http://hl7.org/fhir/StructureDefinition/structuredefinition-wg"
 * ^extension.valueCode = #fm
 
@@ -437,7 +437,7 @@ Description: "Indicates the number of members that have opted out of sharing "
 Extension: WhenAdjudicated
 Id: base-ext-when-adjudicated
 Title: "When Adjudicated"
-Description: "Date and Time when Adjudication Action took place. NOTE: that this extension may be replaced by an inter-version extension after R6 version of the EOB implements this DataTime element."
+Description: "Date and Time when Adjudication Action took place. NOTE: that this extension may be replaced by an inter-version extension after R6 version of the EOB implements this DateTime element."
 * ^context[0].type = #element
 * ^context[0].expression = "ExplanationOfBenefit.adjudication"
 * ^context[+].type = #element

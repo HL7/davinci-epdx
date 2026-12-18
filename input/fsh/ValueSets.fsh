@@ -145,7 +145,7 @@ ValueSet: PDexSupportingInfoType
 Title: "PDex SupportingInfo Type"
 Description: """
 Used as the discriminator for the types of supporting information for the PDEX Prior Authorization.
-Based on the CARIN IG for Blue Button� Implementation Guide.
+Based on the CARIN IG for Blue Button® Implementation Guide.
 """
 * ^experimental = true
 * codes from system PDexSupportingInfoTypeCS
@@ -175,7 +175,7 @@ There are various types of CPT codes:
 
 **Category III:** These are temporary alphanumeric codes for new and developing technology, procedures and services. They were created for data collection, assessment and in some instances, payment of new services and procedures that currently don’t meet the criteria for a Category I code.
 
-**Proprietary Laboratory Analyses (PLA) codes:** Recently added to the CPT code set, these codes describe proprietary clinical laboratory analyses and can be either provided by a single (solesource) laboratory or licensed or marketed to multiple providing laboratories that are cleared or approved by the Food and Drug Administration (FDA)). This category includes but is not limited to Advanced Diagnostic Laboratory Tests (ADLTs) and Clinical Diagnostic Laboratory Tests (CDLTs), as defined under the Protecting Access to Medicare Act of 2014 (PAMA).
+**Proprietary Laboratory Analyses (PLA) codes:** Recently added to the CPT code set, these codes describe proprietary clinical laboratory analyses and can be either provided by a single (solesource) laboratory or licensed or marketed to multiple providing laboratories that are cleared or approved by the Food and Drug Administration (FDA). This category includes but is not limited to Advanced Diagnostic Laboratory Tests (ADLTs) and Clinical Diagnostic Laboratory Tests (CDLTs), as defined under the Protecting Access to Medicare Act of 2014 (PAMA).
 
 To obtain CPT, please see the license request form [here](http://info.commerce.ama-assn.org/ama-data-file-request-2020)
 
@@ -228,7 +228,7 @@ CMS maintains HIPPS. There are no known constraints on the use of HIPPS. See mor
 
 // --------------------------
 ValueSet: OrgTypeVS
-Title: "Organization Type VS"
+Title: "Organization Type Value Set"
 Description:  "Categories of organizations based on criteria in provider directories."
 * ^experimental = true
 * codes from system OrgTypeCS

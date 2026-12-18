@@ -2,7 +2,7 @@
 
 The [US Core 3.1.1 Patient]({{site.data.fhir.ver.uscore3}}/StructureDefinition-us-core-patient.html) or
 [US Core 6.1.0 Patient]({{site.data.fhir.ver.uscore6}}/StructureDefinition-us-core-patient.html) resource 
-§pdex-35: *SHALL** be used to express a member's demographic information. §
+§pdex-35: **SHALL** be used to express a member's demographic information. §
 
 The essential fields (Must Support or Cardinality greater than 0..*) to be provided in the
 [US Core 3.1.1 Patient]({{site.data.fhir.ver.uscore3}}/StructureDefinition-us-core-patient.html) or

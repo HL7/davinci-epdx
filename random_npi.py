@@ -2,7 +2,7 @@
 # 10th digit
 # This is created to assist IG authors in creating a 10 digit NPI number that will pass the US Core checks
 # requires luhncheck module. Install with pip3 install luhncheck
-# Vallid NPI: 1982947230
+# Valid NPI: 1982947230
 # Author: @ekivemark, OnyxHealth.io
 
 import random

@@ -7,6 +7,6 @@
 // Add Date Time
 Instance: Example-WhenAdjudicated
 InstanceOf: WhenAdjudicated
-Description: "Example of when an adjudication action took place. NOTE: that this extension may be replaced by an inter-version extension after R6 version of the EOB implements this DataTime element."
+Description: "Example of when an adjudication action took place. NOTE: that this extension may be replaced by an inter-version extension after R6 version of the EOB implements this DateTime element."
 Usage: #inline
 * valueDateTime = "2024-07-23T17:26:23.217+00:00"

@@ -11,7 +11,7 @@ In future versions of this IG there is a desire to ensure that all Device identi
 
 {% include style_insert_table_blue.html %}
 
-he essential fields (Must Support or Cardinality greater than 0..*) to be provided in the [PDex Device](StructureDefinition-pdex-device.html) resource are:
+The essential fields (Must Support or Cardinality greater than 0..*) to be provided in the [PDex Device](StructureDefinition-pdex-device.html) resource are:
 
 {% include style_insert_table_blue.html %}
 

@@ -244,7 +244,7 @@ Description:  "Endpoint Payload Types are constrained to NA (Not Applicable) as 
 
 
 CodeSystem: TrustFrameworkTypeCS
-Title: "Trust FrameworkType Code System"
+Title: "Trust Framework Type Code System"
 Description: "Trust Framework Type"
 * ^experimental = false
 * #DirectTrust "Direct Trust" "Direct Trust"

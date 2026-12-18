@@ -30,7 +30,7 @@ Description: "CodeSystem for source formats that identify what non-FHIR source w
 * ^extension.url = "http://hl7.org/fhir/StructureDefinition/structuredefinition-wg"
 * ^extension.valueCode = #fm
 * #hl7v2other "HL7 v2" "HL7 v2 Message"
-* #hl7v2oru "HL7 v2 ORU" "HL7 v2 Structured Observation Report(ORU) message"
+* #hl7v2oru "HL7 v2 ORU" "HL7 v2 Structured Observation Report (ORU) message"
 * #hl7v2adt "HL7 v2 ADT" "HL7 v2 Admit, Discharge Transfer (ADT) message"
 * #hl7v2r01 "HL7 v2 R01" "HL7 v2 Observation (R01) message"
 * #hl7v2rsp "HL7 v2 RSP" "HL7 V2 Immunization Record Response"

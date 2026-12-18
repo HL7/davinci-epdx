@@ -15,7 +15,7 @@ The FHIR Group profiles defined in this section ([Member Opt-Out Group](Structur
 <b><i>Provider Access API bulk (v2)</i></b>
 
 Data guidance in this version of the IG is based on feedback from payers that need to create large Treatment Relationship Lists (TRL) for in-network/contracted practitioners and organizations. 
-This version of the API adds a Provider-Member-Match operation that is built on the Payer-to-Payer Bulk Member Match that has been ballotted and extensively tested at Connectathons. 
+This version of the API adds a Provider-Member-Match operation that is built on the Payer-to-Payer Bulk Member Match that has been balloted and extensively tested at Connectathons. 
 
 The Provider-Member-Match is provided to support the requirements of the CMS Prior Authorization Rule (CMS-0057) for payers that need to create large group lists that represent treatment relationships between in-network providers and health plan members.
 
@@ -31,7 +31,7 @@ Providers and Payers are encouraged to support Provider Access (v2). It provides
 - Providers can notify patients of new patients they are treating.
 - Provider can submit a member match for members they are planning to treat without retrieving the information for all members that are attributed to them.
 - The Provider-member-match enables data exchange to be focused on members who are actively seeking care.
-- If providers focus on active patientes, the default list of members to retrieve data for will be smaller than requesting an entire list. This will be easier and more efficient to process for payers.
+- If providers focus on active patients, the default list of members to retrieve data for will be smaller than requesting an entire list. This will be easier and more efficient to process for payers.
 - Payers can still apply member opt-out checks to the list provided by the provider.
 - Payers can apply business rules to determine a current or impending treatment relationship between provider and member.
 - Some payers have expressed a desire to provide more granular opt-out. Version 2 of the Provider Access API makes this easier to accomplish.
@@ -94,7 +94,7 @@ These two profiles are intended for **internal use by the implementer** when an 
 
 #### Member-Provider TRL
 
-§pdex-247: The Member-Provider TRL **MAY** be determined by referencing a legacy syystem or API. § §pdex-248: Where a payer chooses to use FHIR Group resources to manage the Treatment Relationship the Payer **SHALL** create a Member-Treatment Group conforming to the [Member-Provider Treatment Relationship Group Profile](StructureDefinition-pdex-treatment-relationship.html) that has the member as the "key" to the list (via a characteristic containing the Patient ID). § §pdex-249: The providers **SHALL** be represented as the cohort, or subjects in the list (as group members). § The profile supports detailed treatment relationship information including attestation date, treatment period, and relationship type. §pdex-250: This list **SHALL** then be used during a Provider-Member-Match operation to determine if the provider is permitted to retrieve data about the member. § 
+§pdex-247: The Member-Provider TRL **MAY** be determined by referencing a legacy system or API. § §pdex-248: Where a payer chooses to use FHIR Group resources to manage the Treatment Relationship the Payer **SHALL** create a Member-Treatment Group conforming to the [Member-Provider Treatment Relationship Group Profile](StructureDefinition-pdex-treatment-relationship.html) that has the member as the "key" to the list (via a characteristic containing the Patient ID). § §pdex-249: The providers **SHALL** be represented as the cohort, or subjects in the list (as group members). § The profile supports detailed treatment relationship information including attestation date, treatment period, and relationship type. §pdex-250: This list **SHALL** then be used during a Provider-Member-Match operation to determine if the provider is permitted to retrieve data about the member. § 
 
 §pdex-251: The payer **MAY** apply their own rules for determining a Treatment Relationship. § 
 
@@ -387,7 +387,7 @@ be followed.
 
 §pdex-312: Implementers **SHOULD** implement OAuth 2.0 access management in accordance with the SMART Backend Services §
 Authorization Profile. When SMART Backend Services Authorization is used, Bulk Data Status Request and Bulk Data 
-§pdex-313: Output File Requests with requiresAccessToken=true **SHALL** be protected the same way the Bulk Data Kick-off Request, §
+§pdex-313: Output File Requests with requiresAccessToken=true **SHALL** be protected the same way as the Bulk Data Kick-off Request, §
 including an access token with scopes that cover all resources being exported. §pdex-314: A server **MAY** §
 additionally restrict Bulk Data Status Request and Bulk Data Output File Requests by limiting 
 them to the client that originated the export. §pdex-315: Health plans **SHALL** limit the data returned to §

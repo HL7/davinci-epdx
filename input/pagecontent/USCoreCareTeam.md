@@ -12,7 +12,7 @@ The essential fields (Must Support or Cardinality greater than 0..*) to be provi
 | CareTeam.status      |  status      |     0..1    | code                                                                                               |
 | CareTeam.subject     |  subject     |     1..1    | Reference(US Core Patient Profile)                                                                 |
 | CareTeam.participant |  participant |     1..*    | BackboneElement                                                                                    |
-| CareTeam.role        |  role        |     1..1    | CodeableConcept                                                                                    |
+| CareTeam.participant.role        |  role        |     1..1    | CodeableConcept                                                                                    |
 | CareTeam.member      |  member      |     1..1    | Reference(US Core Patient Profile \| US Core Practitioner Profile \| US Core Organization Profile) |
 
 

@@ -78,4 +78,4 @@ I created image-sources/pdex and copied plantuml files in to the directory and p
 ## Conformance Language
 The STU2.1.1 update introduced a table of conformance language used in narrative text (markdown files).
 
-A narrative-conformance.md file was created with three section markers. The publisher populate a table to replace the markers. The table displays all {section marker}pdex-nnn {sentence} {section marker} entries found in the markdown files.
+A narrative-conformance.md file was created with three section markers. The publisher populates a table to replace the markers. The table displays all {section marker}pdex-nnn {sentence} {section marker} entries found in the markdown files.
