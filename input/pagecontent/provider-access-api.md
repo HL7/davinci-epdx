@@ -167,7 +167,7 @@ with those managed by the Payer, The extension is:
 
 A Provider Representative may need to manage multiple attribution lists. The FHIR Group resource 
 supports searching on characteristic. To enable searching the 
-[PDexMemberMatchGroup Profile](StructureDefinition-pdex-member-match-group.html)
+[PDexProviderGroup Profile](StructureDefinition-pdex-provider-group.html)
 sets the characteristic element to include the "pdexprovidergroup" code, the identifier of the 
 provider in (characteristic.valueReference), sets characteristic.exclude to false and 
 characteristic.period.start to the date attribution list creation or update.
@@ -317,7 +317,7 @@ That IG also encourages the use of the OAuth2.0 Dynamic Client Registration Prot
 to use the B2B protocols detailed in the 
 [HL7 Security for Scalable Registration, Authentication, and Authorization](http://hl7.org/fhir/us/udap-security/STU1/) IG.
 
-If the protocols detailed in the above UDAP Security IG's [Business to Business](https://hl7.org/fhir/us/udap-security/b2b.html)) section are used, 
+If the protocols detailed in the above UDAP Security IG's [Business to Business](https://hl7.org/fhir/us/udap-security/b2b.html) section are used, 
 it is recommended that the subject_id in the B2B Authorization Extension Object (Key Name: "hl7-b2b") 
 contain the NPI of the Provider for which Attributed Patient data is being requested. For instances 
 where health plan generated attribution lists cover more than a single provider, the subject_id could 

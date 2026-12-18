@@ -75,7 +75,7 @@ The R4 asynchronous request pattern was designed for bulk data export and delive
 
 Payer-to-Payer Exchange is an **"opt-in"** choice for Members. §pdex-138: The requesting (or New) health plan **SHALL** request permission (i.e., consent) from the Member to retrieve the data from their prior plan. §
 
-§pdex-139: The Bulk Payer-to-Payer Exchange described in this section and the [Payer-to-Payer (single Member) Exchange](payertopayerexchange.html) **SHALL** exchange the same data set; § the data set is enumerated in §pdex-140 below. The two methods differ in how they move that data (bulk async export vs. per-member synchronous retrieval), not in what is moved.
+§pdex-139: The Bulk Payer-to-Payer Exchange described in this section and the [Payer-to-Payer (single Member) Exchange](payertopayerexchange.html) **SHALL** exchange the same data set; § the data set is enumerated in §pdex-158 below. The two methods differ in how they move that data (bulk async export vs. per-member synchronous retrieval), not in what is moved.
 
 §pdex-140: The following data **SHALL** be exchanged with §
 the prior plan for each Member that provides their consent in order for the 

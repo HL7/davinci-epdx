@@ -121,7 +121,7 @@ The following example of a DocumentReference and associated PDex Provenance reso
 ### Example: Unstructured Document with Provenance
 
 - The example US Core DocumentReference is here: [DocumentReference-123456.html](DocumentReference-123456.html)
-- The associated PDex Provenance resource is here: [Provenance-1000006.html](Provenance-1000006.html)
+- The associated PDex Provenance resource is here: [Provenance-1000016.html](Provenance-1000016.html)
 
 
 
